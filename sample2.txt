@@ -1,0 +1,360 @@
+Of course. Here are 50 more multiple-choice questions based on the deeper technical content from the provided lecture notes.
+
+---
+
+### Multiple Choice Questions: Anatomy & Technical Specifications of Industrial Robots
+
+**1. Which of the following is a core component of an industrial robot system?**
+a) Hydraulic Fluid
+b) A Teach Pendant
+c) A Human Operator
+d) A Cloud Server
+
+**2. The physical arm of a robot is formally called the:**
+a) End-Effector
+b) Manipulator
+c) Controller
+d) Actuator
+
+**3. What is the primary purpose of the Teach Pendant?**
+a) To provide power to the robot
+b) For programming and manually guiding the robot
+c) To act as a safety guard
+d) To cool the robot's motors
+
+**4. Cables connecting the robot controller to the manipulator typically carry:**
+a) Only electrical power
+b) Only data signals
+c) Power, sensor data, and signals for pneumatics/actuators
+d) Only compressed air
+
+**5. An end-effector is also known as a:**
+a) Controller
+b) Teach Pendant
+c) Tool
+d) Servo Drive
+
+**6. Which of the following is an example of an optional robot accessory?**
+a) The robot's controller
+b) The robot's manipulator
+c) An external camera or sensor
+d) The main power cable
+
+**7. The robot's "brain," containing the hardware and software for operation, is the:**
+a) Teach Pendant
+b) End-Effector
+c) Manipulator
+d) Controller
+
+**8. A typical Industrial PC (IPC) in a robot controller might run which type of operating system?**
+a) macOS
+b) Windows 10 Home
+c) Real-Time Operating System (RT-OS) like VxWorks
+d) Android
+
+**9. Servo Drives in the controller are responsible for:**
+a) Programming the robot's path
+b) Controlling the precise movement of the robot's motors
+c) Providing internet connectivity
+d) Gripping the object
+
+**10. What is the purpose of a backup battery in the robot controller?**
+a) To power the entire robot during a blackout
+b) To maintain memory and absolute position data
+c) To charge the Teach Pendant
+d) To power the external sensors
+
+**11. I/O Modules in the controller are used to interface with:**
+a) The robot's joints
+b) Grippers, sensors, and other peripheral devices
+c) The company's network
+d) The electrical grid
+
+**12. Data communication between controller components often uses protocols like:**
+a) USB and HDMI
+b) Profinet and EtherCAT
+c) Bluetooth and Wi-Fi
+d) HTTP and FTP
+
+**13. The maximum weight a robot can lift, including the end-effector and object, is its:**
+a) Tare Weight
+b) Supplementary Load
+c) Payload
+d) Kinetic Mass
+
+**14. Performance parameters like repeatability are certified based on:**
+a) The robot's maximum speed
+b) The specified payload
+c) The age of the robot
+d) The colour of the robot
+
+**15. A "Supplementary Load" refers to:**
+a) The main payload
+b) An extra load mounted on the robot's arm links, not the flange
+c) The weight of the controller
+d) The electrical load of the motor
+
+**16. The number of axes on an industrial robot directly corresponds to its:**
+a) Payload capacity
+b) Number of Degrees-of-Freedom (DoF)
+c) Repeatability
+d) Cost
+
+**17. A FANUC R-2000iC/210F is an example of a:**
+a) 4-Axis SCARA robot
+b) 6-Axis Articulated robot
+c) 3-Axis Cartesian robot
+d) 7-Axis Redundant robot
+
+**18. The standard for the mounting flange hole pattern on a robot is:**
+a) ISO 9283
+b) DIN ISO 9409
+c) ANSI/RIA R15.06
+d) IEC 60204-1
+
+**19. A standard mounting flange is important because it enables:**
+a) Higher repeatability
+b) Interchangeability of tools from different manufacturers
+c) The robot to lift more weight
+d) Faster programming
+
+**20. "Pose Repeatability" is a measure of:**
+a) The robot's top speed
+b) How consistently the robot returns to the same commanded position
+c) The robot's power consumption
+d) The flexibility of the robot's arm
+
+**21. Geometrically, repeatability is defined as the radius of a sphere that contains:**
+a) The robot's entire work envelope
+b) All points reached when trying to achieve one commanded pose
+c) The path of the end-effector
+d) The robot's singularities
+
+**22. The international standard that defines robot performance criteria like repeatability is:**
+a) DIN ISO 9409
+b) ISO 9283
+c) ISO 9001
+d) ANSI B11.0
+
+**23. A typical repeatability value for a high-precision industrial robot is around:**
+a) ±1.0 mm
+b) ±0.05 mm
+c) ±10.0 mm
+d) ±0.5 m
+
+**24. Which of the following is a possible mounting position for an industrial robot?**
+a) Floating
+b) Submerged
+c) Ceiling
+d) Magnetic
+
+**25. The 3D space within which a robot can operate is called its:**
+a) Payload sphere
+b) Control volume
+c) Working envelope
+d) Kinematic field
+
+**26. The working envelope also indicates the robot's:**
+a) Maximum speed
+b) Maximum reach
+c) IP rating
+d) Number of I/O ports
+
+**27. A Cartesian robot's movement is based on:**
+a) Three rotary joints
+b) Two rotary and one linear joint
+c) Three linear (prismatic) joints
+d) A parallel linkage
+
+**28. Which application is a Cartesian robot particularly well-suited for?**
+a) Welding on a car body
+b) Laser cutting on a flat sheet
+c) Assembling circuit boards
+d) Painting complex 3D shapes
+
+**29. A Spherical Robot (2R1P) has:**
+a) 2 linear joints and 1 rotary joint
+b) 2 rotary joints and 1 linear joint
+c) 3 rotary joints
+d) 3 linear joints
+
+**30. Spherical robots are considered to have:**
+a) A very large and versatile workspace
+b) Become obsolete due to limitations
+c) The best repeatability
+d) The highest payload capacity
+
+**31. An Articulated robot is characterized by its:**
+a) Parallel structure
+b) Series of rotary joints resembling a human arm
+c) Three linear axes
+d) Ability to only move in a plane
+
+**32. A key feature of a 6-axis articulated robot is its ability to:**
+a) Move faster than any other type
+b) Position and orient its tool arbitrarily in 3D space
+c) Lift the heaviest payloads
+d) Operate without a controller
+
+**33. A planar robot typically has:**
+a) 6 Degrees of Freedom
+b) 2 or 3 Degrees of Freedom
+c) 1 Degree of Freedom
+d) 7 Degrees of Freedom
+
+**34. A robot with more than 6 Degrees of Freedom is called a:**
+a) Complex robot
+b) Redundant robot
+c) Simple robot
+d) Cartesian robot
+
+**35. An "Open loop" kinematic structure refers to a:**
+a) Parallel robot
+b) Serial robot
+c) Robot with feedback sensors
+d) Mobile robot
+
+**36. A "Closed loop" kinematic structure is found in:**
+a) SCARA robots
+b) Articulated robots
+c) Parallel robots like the Delta
+d) Cartesian robots
+
+**37. An anthropomorphic robot is designed to:**
+a) Resemble human form and movement
+b) Work only underwater
+c) Fly
+d) Perform only welding tasks
+
+**38. Which of these is a category of mobile robots?**
+a) Fixed
+b) Legged
+c) Mounted
+d) Repetitive
+
+**39. A Delta robot is a type of:**
+a) Serial Cartesian robot
+b) Parallel robot
+c) Spherical robot
+d) Heavy-lift robot
+
+**40. SCARA robots are primarily known for their excellence in:**
+a) High-precision arc welding
+b) Fast, precise horizontal movement
+c) Lifting very heavy loads
+d) Outdoor navigation
+
+**41. A major advantage of a serial robot is:**
+a) Simple and intuitive programming of Cartesian motions
+b) Extremely high stiffness
+c) Simple inverse kinematics
+d) Large workspace relative to its size
+
+**42. Programming a path in "Joint Space" often results in a tool path that is:**
+a) A perfect straight line
+b) Difficult to predict, consisting of segments of arcs
+c) Only applicable for point-to-point moves
+d) The fastest possible path
+
+**43. Configuring axis-specific workspace limits is crucial for:**
+a) Increasing the robot's payload
+b) Preventing collisions with surrounding objects
+c) Improving the robot's repeatability
+d) Making the robot waterproof
+
+**44. A "singularity" in robotics is a position where:**
+a) The robot is turned off
+b) The robot loses one or more degrees of freedom
+c) The repeatability is at its best
+d) The payload is maximum
+
+**45. The Delta parallel robot is renowned for its:**
+a) Ability to lift several tons
+b) Extremely fast and precise motion in a limited workspace
+c) Simple mechanical design and kinematics
+d) Massive work envelope
+
+**46. A key challenge in programming parallel robots is:**
+a) Their lack of speed
+b) Their complex kinematics and existence of singularities
+c) Their inability to do pick-and-place tasks
+d) Their high cost of maintenance
+
+**47. Which motion type is used for tasks like welding and painting that require a continuous path?**
+a) Point-to-Point (PTP)
+b) Joint Space motion
+c) Interpolated spline trajectory
+d) Compliant motion
+
+**48. "Compliant Motion" is achieved by using what kind of sensors?**
+a) Vision sensors
+b) Temperature sensors
+c) Force/Torque sensors
+d) Proximity sensors
+
+**49. Which of these is a real-time communication protocol used in robot controllers?**
+a) HTTP
+b) Profibus
+c) SMTP
+d) HTML
+
+**50. According to the last slide, the next topic in the lecture series is:**
+a) Sensors
+b) Programming
+c) Actuators
+d) Applications
+
+---
+
+### Answer Key
+
+1.  b
+2.  b
+3.  b
+4.  c
+5.  c
+6.  c
+7.  d
+8.  c
+9.  b
+10. b
+11. b
+12. b
+13. c
+14. b
+15. b
+16. b
+17. b
+18. b
+19. b
+20. b
+21. b
+22. b
+23. b
+24. c
+25. c
+26. b
+27. c
+28. b
+29. b
+30. b
+31. b
+32. b
+33. b
+34. b
+35. b
+36. c
+37. a
+38. b
+39. b
+40. b
+41. a
+42. b
+43. b
+44. b
+45. b
+46. b
+47. c
+48. c
+49. b
+50. c

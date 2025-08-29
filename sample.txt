@@ -1,0 +1,354 @@
+**1. What is the origin of the term 'robot'?**
+a) A Greek word meaning "automaton"
+b) A Czech word meaning "forced labour" or "serf"
+c) A Latin word for "servant"
+d) An English acronym for "Robotic Operating Buddy"
+
+**2. In which work did the word 'robotics' first appear?**
+a) Karel Čapek's R.U.R.
+b) Isaac Asimov's I, Robot
+c) Isaac Asimov's Runaround
+d) George Devol's robot patent
+
+**3. According to Asimov's First Law of Robotics, a robot:**
+a) Must protect its own existence above all else.
+b) Must obey all human orders without question.
+c) May not injure a human being or allow one to come to harm through inaction.
+d) May replace human workers in any task.
+
+**4. The Second Law of Robotics states that a robot must:**
+a) Protect its own existence.
+b) Obey human orders unless they conflict with the First Law.
+c) Never communicate with other robots.
+d) Be efficient in all tasks.
+
+**5. The Third Law of Robotics prioritizes:**
+a) Human orders over robot self-preservation.
+b) Robot self-preservation, as long as it doesn't conflict with the First or Second Law.
+c) Efficiency over safety.
+d) The completion of its programmed task.
+
+**6. Who invented the first stationary industrial robot?**
+a) Joseph Engelberger
+b) Isaac Asimov
+c) George Devol
+d) Karel Čapek
+
+**7. Which company developed the Unimate robot?**
+a) General Motors
+b) Condec Corporation
+c) Unimation Inc.
+d) Fanuc
+
+**8. The first production-line serial robot was delivered to a GM factory in:**
+a) 1954
+b) 1956
+c) 1961
+d) 1969
+
+**9. The "Four D's of Robotics" used to decide on robot implementation are:**
+a) Digital, Dynamic, Durable, Direct
+b) Dirty, Dull, Dangerous, Difficult
+c) Design, Develop, Deploy, Debug
+d) Drive, Direct, Deploy, Done
+
+**10. An example of a medical robot is:**
+a) NASA Space Robot
+b) da-Vinci Medical Robot
+c) DAKSH Defence Robot
+d) UAV Netra
+
+**11. Which of these is an application of robotics in defence?**
+a) da-Vinci
+b) UAV Netra
+c) BOSCH Agricultural Robot
+d) tmsuk Rescue Robot
+
+**12. Which of these is NOT a typical industrial application of robots?**
+a) Material Handling
+b) Painting
+c) Creative Writing
+d) Welding
+
+**13. An industrial robot's end-effector could be a:**
+a) Servo Drive
+b) Teach Pendant
+c) Gripper or Welding Gun
+d) Controller PC
+
+**14. What is the primary function of a robot's controller?**
+a) To physically move the manipulator arm
+b) To house the hardware and software that operates the robot
+c) To act as the end-effector tool
+d) To provide power to the entire factory
+
+**15. What is used to program an industrial robot on the shop floor?**
+a) A keyboard and mouse
+b) A Teach Pendant
+c) An IPC with RT-OS
+d) Profibus cables
+
+**16. The "Payload" of a robot refers to:**
+a) The cost of the robot
+b) The maximum weight it can lift, including the end-effector
+c) The number of tasks it can perform
+d) Its programming language
+
+**17. Robot performance parameters like repeatability are certified based on:**
+a) The colour of the robot
+b) The manufacturer's brand name
+c) The specified payload weight
+d) The age of the robot
+
+**18. A "Supplementary Load" is:**
+a) The main payload of the robot.
+b) An additional load a robot can carry on one of its moving links.
+c) The weight of the robot's controller.
+d) The electrical load required to operate the robot.
+
+**19. The number of axes on a typical industrial serial robot corresponds to its:**
+a) Payload capacity
+b) Number of Degrees-of-Freedom (DoF)
+c) Repeatability value
+d) Mounting position
+
+**20. A SCARA robot typically has how many axes?**
+a) 3
+b) 4
+c) 6
+d) 7
+
+**21. The standard for mounting flange hole patterns is:**
+a) ISO 9283
+b) DIN ISO 9409
+c) Profinet
+d) EtherCAT
+
+**22. What does a standard mounting flange ensure?**
+a) High repeatability
+b) Interchangeability of end-effector tools
+c) Increased payload capacity
+d) Better weather resistance
+
+**23. "Pose Repeatability" is geometrically defined as:**
+a) The maximum speed of the robot.
+b) The radius of the smallest sphere encompassing all positions reached for the same command.
+c) The weight of the end-effector.
+d) The number of axes.
+
+**24. The standard that defines repeatability and its measurement is:**
+a) DIN ISO 9409
+b) ISO 9283
+c) Profibus
+d) None of the above
+
+**25. Typical repeatability for industrial robots is in the range of:**
+a) ±1 to ±5 mm
+b) ±0.05 to ±0.1 mm
+c) ±0.5 to ±1.0 m
+d) ±10 to ±20 cm
+
+**26. A robot can be mounted on the:**
+a) Floor only
+b) Floor or Wall only
+c) Floor, Ceiling, Wall, or Inclined
+d) Ceiling only
+
+**27. The shape of a robot's working envelope can be:**
+a) Only rectangular
+b) Only spherical
+c) Cylindrical, Cartesian, Spherical, or Articulated
+d) Only 2D
+
+**28. The working envelope also indicates the robot's:**
+a) Price
+b) Maximum reach
+c) Programming language
+d) Power consumption
+
+**29. A Cartesian Gantry robot has:**
+a) 3 rotary joints
+b) 2 rotary and 1 prismatic joint
+c) 3 linear (prismatic) joints
+d) 6 rotary joints
+
+**30. Which type of robot is commonly used for CMM and laser cutting?**
+a) Articulated
+b) Spherical
+c) SCARA
+d) Cartesian
+
+**31. A Spherical Robot (2R1P) is characterized by:**
+a) 2 prismatic and 1 rotary joint
+b) 2 rotary joints and 1 prismatic joint
+c) 3 linear joints
+d) 6 rotary joints
+
+**32. Spherical robots are now mostly:**
+a) The most common robot type
+b) Obsolete
+c) Used for surgical applications
+d) The cheapest option
+
+**33. Articulated robots are:**
+a) Always parallel robots
+b) Serial chained robots with rotary joints
+c) Only capable of 2D movement
+d) Not used for welding
+
+**34. Which of these companies is a major maker of articulated robots?**
+a) Guidi AG
+b) IAI
+c) KUKA
+d) tmsuk
+
+**35. Degrees of Freedom (DoF) is the number of:**
+a) Tools a robot can use
+b) Independent parameters that define its configuration
+c) People it can replace
+d) Tasks it can learn
+
+**36. A robot that can move in 3D space and fully orient its tool has:**
+a) 3 DoF
+b) 4 DoF
+c) 6 DoF
+d) 8 DoF
+
+**37. An example of an open-loop kinematic structure is a:**
+a) Parallel robot
+b) Serial robot
+c) Delta robot
+d) Hybrid robot
+
+**38. A robot that uses legs for movement is classified as:**
+a) Wheeled Mobile Robot
+b) Flying Robot
+c) Legged Mobile Robot
+d) Fixed Robot
+
+**39. Which category would an UAV (Drone) fall under?**
+a) Swimming robot
+b) Aerial or Flying robot
+c) Domestic robot
+d) Cartesian robot
+
+**40. SCARA robots are known for their speed and are primarily used in:**
+a) The automotive welding industry
+b) Underwater exploration
+c) The electronics industry for pick-and-place
+d) Agricultural harvesting
+
+**41. Delta robots are known for being:**
+a) Slow and strong
+b) Extremely fast and precise
+c) Ideal for heavy lifting
+d) Having a large workspace
+
+**42. A key advantage of serial robots is:**
+a) Complex kinematics
+b) Simple and easy programming
+c) High power/weight ratio
+d) Large workspace for their size
+
+**43. In serial robots, joint space trajectories:**
+a) Are easy to predict for the tool path
+b) Create segments of circular arcs in space, making the tool path difficult to estimate
+c) Are only used for point-to-point motion
+d) Do not require any programming skill
+
+**44. Configuring axis-specific workspaces helps to:**
+a) Increase the robot's payload
+b) Limit joint motions to prevent collisions
+c) Make the robot move faster
+d) Improve its repeatability
+
+**45. A popular variant of a parallel robot is the:**
+a) 6-Axis Articulated robot
+b) 3-DoF Delta robot
+c) Cartesian Gantry robot
+d) Spherical robot
+
+**46. A major advantage of parallel robots like the Delta is their:**
+a) Simple kinematic solutions
+b) Extremely large workspace
+c) High power/weight ratio and speed
+d) Ease of programming joint trajectories
+
+**47. A major challenge with parallel robots is:**
+a) They are very slow
+b) They have a low payload capacity
+c) They have complex mechanisms and kinematics
+d) They cannot be used for pick-and-place
+
+**48. For which task is a Compliant Motion using Force/Torque sensors typically used?**
+a) High-speed pick-and-place
+b) Precise assembly tasks that require "feeling" the force
+c) Simple point-to-point movement
+d) Offline programming
+
+**49. Which communication protocol was mentioned in the context of robot controllers?**
+a) USB and Bluetooth
+b) Profinet, DeviceNet, Profibus, EtherCAT
+c) HTTP and FTP
+d) TCP/IP and UDP
+
+**50. What is the next topic hinted at the end of the lecture notes?**
+a) Sensors
+b) Actuators
+c) Programming Languages
+d) Business Models
+
+---
+
+### Answer Key
+
+1.  b
+2.  c
+3.  c
+4.  b
+5.  b
+6.  c
+7.  c
+8.  c
+9.  b
+10. b
+11. b
+12. c
+13. c
+14. b
+15. b
+16. b
+17. c
+18. b
+19. b
+20. b
+21. b
+22. b
+23. b
+24. b
+25. b
+26. c
+27. c
+28. b
+29. c
+30. d
+31. b
+32. b
+33. b
+34. c
+35. b
+36. c
+37. b
+38. c
+39. b
+40. c
+41. b
+42. b
+43. b
+44. b
+45. b
+46. c
+47. c
+48. b
+49. b
+50. b
